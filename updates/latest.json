@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "product": "Painel do Prime",
+  "channel": "stable",
+  "version": "0.17.28",
+  "publishedAt": null,
+  "minimumSupportedVersion": "0.17.28",
+  "releaseNotes": "Versão-base registrada para inicializar a Central de Atualizações.",
+  "releaseUrl": "https://github.com/Pabloyzs/Painel-do-Prime/releases",
+  "downloadUrl": null,
+  "sha256": null,
+  "mandatory": false
+}
